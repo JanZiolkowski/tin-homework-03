@@ -1,0 +1,34 @@
+15th of October 2024 year.
+
+Node.js - engine to run JavaScript code.
+
+Each of the tasks should be in separate files. Then we will zip it all to zip folder.
+
+for...in - used for maps or objects attributes
+
+arrays are treated as objects
+
+Task 6
+
+Number() - it returns number or nothing it if variable is not parsable to number
+isNan() - check if it is nothing
+
+throw Error("message") - if we have wrong case, and we can possibly catch it.
+
+Task 7:
+variable number of parameters - function f (...args){
+	console.log(args.length)
+}
+
+f(1);f("24",false);f(true;{},[]) f([1,2,3,4]) = length 1 of array of arguments
+
+Task 8:
+
+-> when we pass reference of a function to function , we shouldnt pass it with parameters
+-> proper example performing arithmetic operations
+
+Task 9: How do you create objects in JavaScript?
+
+
+
+Task 10:
