@@ -32,3 +32,5 @@ Task 9: How do you create objects in JavaScript?
 
 
 Task 10:
+
+Tasks from 1 to 6 doesnt have need to have arguments!! It can just show functionality of crrating array, object, etc.
