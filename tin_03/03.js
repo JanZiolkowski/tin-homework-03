@@ -1,0 +1,1 @@
+//Task 3.	A function presenting the operation of a for ... in loop (1 point)
