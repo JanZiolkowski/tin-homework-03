@@ -1,13 +1,17 @@
-// code from class, and it is an unfinished one
-// way too fast to be able to rewrite what he wrote
+//Task 6.	A function accepting two (or more) parameters, checking if they are numbers or can be converted to numerical values and
+// performing calculations on them or (if this is not possible) returning an error (1 point)
 
-function fun(param1, param2){
-    console.log(`param1: ${param1} (${typeof param1})), param2: (${typeof param2})`)
-    const num1 = Number(param1);
-    console.log("param1 is a number? " + !isNaN(num1));
-
+function fun(...args){
+    let i = 1
+    console.log("calling the function....")
+    for(parameter of args){
+        console.log(`-> parameter ${i++} : ${parameter}\n\t is of type: ${typeof parameter}`)
+        console.log(`\t is a number : ${typeof parameter == "number"}`)
+        const converitvble = Number(parameter)
+        console.log(`\t is convertible to a number : ${!isNaN(parameter)}`)
+    }
 
 }
 
-fun("123ghg", 123);
+fun("123ghg", -123.23);
 fun(345, [1, 2, 3]);
