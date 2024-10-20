@@ -1,4 +1,5 @@
-// code from class
+//Task 8.	A function accepting a function as one of the parameters (and using it in some way) + 2 example functions
+// that can be used as its parameters (1 point)
 
 function sum(p1, p2){
     console.log(p1 + p2);

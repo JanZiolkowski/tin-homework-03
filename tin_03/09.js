@@ -1,4 +1,5 @@
-// code from class
+//Task 9.	An example of using a constructor function to create objects - objects should have
+// at least 3 fields of different types and 1 method doing something (1 point)
 
 function Person(_fName, _lName){
     this.fName = _fName;

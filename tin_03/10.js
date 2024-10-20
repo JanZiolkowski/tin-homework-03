@@ -1,4 +1,5 @@
-// code from class
+//Task 10.	An example of using classes to create objects -
+// objects should have at least 3 fields of different types, a constructor and 1 method doing something (1 point)
 
 class Person{
     constructor(_fName, _lName){
