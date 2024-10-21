@@ -1,4 +1,4 @@
-# tin-homework-03
+#  Internet Technologies Homework 3
 This repository was made as a part of the TIN (Technologie internetu / Internet Technologie) course at [PJATK](https://pja.edu.pl).
 It covers 3rd Task, which is first Task from the JavaScript
 
