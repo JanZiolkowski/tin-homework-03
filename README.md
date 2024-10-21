@@ -23,3 +23,4 @@ Links:
 - [IntelliJ JavaScript](https://www.jetbrains.com/help/idea/javascript-specific-guidelines.html)
 - [Node.js engine for download](https://nodejs.org/en)
 - [Object prototype](https://www.w3schools.com/jsref/jsref_object_prototype.asp)
+- [Web worker](https://www.w3schools.com/js/js_api_web_workers.asp)
