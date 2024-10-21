@@ -24,9 +24,9 @@ class Train{
     simulateGoingToStation(){
         if (typeof w === "undefined") {
             this.doneDistance=0;
-            console.log("Starting route from the "+ this.startStation + " to the"+ this.endStation);
+            console.log("Starting route from the "+ this.startStation + ".");
             this.simulate()
-            console.log("Reached the end station "+this.endStation)
+            console.log("Train has reached the end station: "+this.endStation + ".")
         }
     }
 
