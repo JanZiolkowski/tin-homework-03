@@ -8,12 +8,20 @@ function sum(p1, p2){
 function mul(p1, p2){
     console.log(p1 * p2)
 }
+function divide(p1, p2){
+    if (p2 ==0){console.log("You cannot divide by zero!")}
+    else{console.log(p1 / p2)}
+}
+function substract(p1, p2){
+    console.log(p1 - p2)
+}
 
-function invoker(someFunction, num1, num2){
-    someFunction();
+function calculate(someFunction, num1, num2){
+    someFunction(num1,num2);
 }
 
 console.log(sum);
-invoker(sum);// this is how you pass the reference to the function (without brackets)
-invoker(mul);
+calculate(sum,1,1);// this is how you pass the reference to the function (without brackets)
+calculate(mul,2,2);
+calculate(divide,2,0);
 
